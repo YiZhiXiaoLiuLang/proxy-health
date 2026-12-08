@@ -469,6 +469,24 @@
     "history/20261207T030008Z-details-04.json",
     "history/20261207T030008Z-details-05.json"
    ]
+  },
+  {
+   "run_id": "20261208T072556Z",
+   "generated_at": "2026-12-08T07:38:00.518Z",
+   "list_sha": "494a8b8a7eb8290705b970f3fe8e740b49efb4ec",
+   "list_committed_at": "2026-12-08T04:52:56Z",
+   "probed": 11532,
+   "ok": 1297,
+   "ok_pct": 11.25,
+   "upstream": "direct",
+   "echo": "whatsmyip.125478.xyz",
+   "summary_file": "history/20261208T072556Z.json",
+   "detail_files": [
+    "history/20261208T072556Z-details-01.json",
+    "history/20261208T072556Z-details-02.json",
+    "history/20261208T072556Z-details-03.json",
+    "history/20261208T072556Z-details-04.json"
+   ]
   }
  ]
 }
