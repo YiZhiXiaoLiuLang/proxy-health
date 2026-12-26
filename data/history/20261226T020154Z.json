@@ -1,0 +1,3735 @@
+{
+ "run_id": "20261226T020154Z",
+ "generated_at": "2026-12-26T02:17:08.904Z",
+ "summary": {
+  "meta": {
+   "fetched_at": "2026-12-26T02:01:54.498Z",
+   "sha": "6c173e87d03612680c0cf4c5ecd700b8685082cb",
+   "committed_at": "2026-12-25T23:34:02Z",
+   "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/6c173e87d03612680c0cf4c5ecd700b8685082cb/proxies/all/data.json",
+   "bytes": 3889251,
+   "sha256": "73b732da1fa1ba1dd858d1c652dca1be5057bf96cdfb9f9526cd71e0b19a11c3",
+   "sampled": 0,
+   "seed": null,
+   "entry_geo_known": 12659,
+   "run_id": "20261226T020154Z",
+   "started_at": "2026-12-26T02:01:54.498Z",
+   "finished_at": "2026-12-26T02:17:08.702Z",
+   "upstream": "direct",
+   "echo_host": "whatsmyip.125478.xyz",
+   "echo_port": 80,
+   "concurrency": 120,
+   "list_sha": "6c173e87d03612680c0cf4c5ecd700b8685082cb",
+   "list_committed_at": "2026-12-25T23:34:02Z"
+  },
+  "list": {
+   "raw_entries": 14646,
+   "unique_entries": 14646,
+   "duplicates_removed": 0,
+   "unique_ips": 12660,
+   "by_protocol": {
+    "socks5": 7785,
+    "socks4": 756,
+    "https": 592,
+    "http": 5513
+   },
+   "by_declared_country": {
+    "US": 3137,
+    "ID": 1185,
+    "RU": 1143,
+    "VN": 563,
+    "CN": 556,
+    "DE": 450,
+    "TH": 450,
+    "ZZ": 420,
+    "GB": 390,
+    "IN": 378,
+    "BR": 357,
+    "NL": 293,
+    "BD": 266,
+    "HK": 260,
+    "PH": 260,
+    "UA": 249,
+    "SG": 232,
+    "CA": 218,
+    "MX": 212,
+    "CO": 211,
+    "FR": 199,
+    "IR": 183,
+    "JP": 153,
+    "AR": 129,
+    "PK": 121,
+    "TR": 114,
+    "KR": 113,
+    "RO": 112,
+    "KE": 111,
+    "KH": 101,
+    "FI": 96,
+    "PL": 85,
+    "CL": 80,
+    "ES": 76,
+    "PE": 71,
+    "VE": 69,
+    "EC": 66,
+    "IT": 65,
+    "SE": 61,
+    "CZ": 60,
+    "NP": 60,
+    "AU": 57,
+    "ZA": 53,
+    "MG": 50,
+    "BG": 48,
+    "HU": 47,
+    "TW": 40,
+    "SY": 39,
+    "IE": 37,
+    "DO": 37,
+    "AE": 36,
+    "EG": 35,
+    "KZ": 34,
+    "LU": 34,
+    "MY": 33,
+    "AM": 32,
+    "LY": 29,
+    "LV": 28,
+    "DK": 27,
+    "IQ": 25,
+    "KG": 23,
+    "CH": 23,
+    "PY": 22,
+    "AL": 21,
+    "AT": 20,
+    "PS": 18,
+    "IL": 18,
+    "EE": 15,
+    "HN": 15,
+    "MD": 15,
+    "LB": 15,
+    "MN": 14,
+    "NG": 14,
+    "GE": 14,
+    "RS": 13,
+    "LT": 13,
+    "YE": 12,
+    "BA": 12,
+    "GT": 12,
+    "HR": 12,
+    "TZ": 11,
+    "SC": 11,
+    "BW": 10,
+    "BE": 10,
+    "CY": 9,
+    "AZ": 8,
+    "PA": 8,
+    "BO": 8,
+    "MK": 7,
+    "PT": 7,
+    "ZW": 6,
+    "UG": 6,
+    "AF": 6,
+    "PR": 6,
+    "UZ": 6,
+    "MM": 5,
+    "NI": 5,
+    "YT": 5,
+    "GR": 5,
+    "SI": 5,
+    "KM": 4,
+    "UY": 4,
+    "SK": 4,
+    "CM": 4,
+    "XK": 4,
+    "BY": 4,
+    "CR": 4,
+    "NZ": 4,
+    "ME": 3,
+    "SA": 3,
+    "GH": 3,
+    "VG": 3,
+    "SN": 3,
+    "CD": 3,
+    "MU": 3,
+    "LA": 3,
+    "MW": 2,
+    "BF": 2,
+    "MT": 2,
+    "GQ": 2,
+    "LS": 2,
+    "CG": 2,
+    "BT": 2,
+    "RE": 2,
+    "QA": 2,
+    "GM": 2,
+    "NO": 2,
+    "MA": 2,
+    "LK": 2,
+    "SV": 2,
+    "BI": 1,
+    "WS": 1,
+    "MZ": 1,
+    "CW": 1,
+    "TT": 1,
+    "ZM": 1,
+    "GP": 1,
+    "CI": 1,
+    "NC": 1,
+    "SD": 1,
+    "CU": 1,
+    "GI": 1,
+    "IS": 1,
+    "BH": 1,
+    "MC": 1,
+    "AO": 1,
+    "SL": 1,
+    "GN": 1,
+    "RW": 1,
+    "GA": 1,
+    "BJ": 1
+   }
+  },
+  "totals": {
+   "probed": 14646,
+   "ok": 2052,
+   "failed": 12594,
+   "ok_pct": 14.01
+  },
+  "by_protocol": {
+   "http": {
+    "total": 5513,
+    "ok": 980,
+    "ok_pct": 17.78
+   },
+   "https": {
+    "total": 592,
+    "ok": 438,
+    "ok_pct": 73.99
+   },
+   "socks4": {
+    "total": 756,
+    "ok": 155,
+    "ok_pct": 20.5
+   },
+   "socks5": {
+    "total": 7785,
+    "ok": 479,
+    "ok_pct": 6.15
+   }
+  },
+  "by_entry_country": {
+   "US": {
+    "total": 2593,
+    "ok": 480,
+    "ok_pct": 18.51
+   },
+   "ID": {
+    "total": 1500,
+    "ok": 281,
+    "ok_pct": 18.73
+   },
+   "RU": {
+    "total": 1124,
+    "ok": 51,
+    "ok_pct": 4.54
+   },
+   "DE": {
+    "total": 584,
+    "ok": 53,
+    "ok_pct": 9.08
+   },
+   "VN": {
+    "total": 584,
+    "ok": 29,
+    "ok_pct": 4.97
+   },
+   "CN": {
+    "total": 547,
+    "ok": 41,
+    "ok_pct": 7.5
+   },
+   "NL": {
+    "total": 478,
+    "ok": 50,
+    "ok_pct": 10.46
+   },
+   "TH": {
+    "total": 453,
+    "ok": 49,
+    "ok_pct": 10.82
+   },
+   "IN": {
+    "total": 405,
+    "ok": 60,
+    "ok_pct": 14.81
+   },
+   "HK": {
+    "total": 361,
+    "ok": 20,
+    "ok_pct": 5.54
+   },
+   "CA": {
+    "total": 298,
+    "ok": 15,
+    "ok_pct": 5.03
+   },
+   "PH": {
+    "total": 286,
+    "ok": 71,
+    "ok_pct": 24.83
+   },
+   "BD": {
+    "total": 274,
+    "ok": 39,
+    "ok_pct": 14.23
+   },
+   "FR": {
+    "total": 273,
+    "ok": 42,
+    "ok_pct": 15.38
+   },
+   "BR": {
+    "total": 262,
+    "ok": 47,
+    "ok_pct": 17.94
+   },
+   "MX": {
+    "total": 261,
+    "ok": 72,
+    "ok_pct": 27.59
+   },
+   "TR": {
+    "total": 250,
+    "ok": 54,
+    "ok_pct": 21.6
+   },
+   "GB": {
+    "total": 245,
+    "ok": 19,
+    "ok_pct": 7.76
+   },
+   "CO": {
+    "total": 244,
+    "ok": 62,
+    "ok_pct": 25.41
+   },
+   "SG": {
+    "total": 243,
+    "ok": 25,
+    "ok_pct": 10.29
+   },
+   "UA": {
+    "total": 204,
+    "ok": 26,
+    "ok_pct": 12.75
+   },
+   "FI": {
+    "total": 194,
+    "ok": 5,
+    "ok_pct": 2.58
+   },
+   "JP": {
+    "total": 169,
+    "ok": 21,
+    "ok_pct": 12.43
+   },
+   "KR": {
+    "total": 136,
+    "ok": 8,
+    "ok_pct": 5.88
+   },
+   "PK": {
+    "total": 129,
+    "ok": 30,
+    "ok_pct": 23.26
+   },
+   "KE": {
+    "total": 123,
+    "ok": 25,
+    "ok_pct": 20.33
+   },
+   "AR": {
+    "total": 110,
+    "ok": 9,
+    "ok_pct": 8.18
+   },
+   "KH": {
+    "total": 107,
+    "ok": 16,
+    "ok_pct": 14.95
+   },
+   "SE": {
+    "total": 104,
+    "ok": 3,
+    "ok_pct": 2.88
+   },
+   "PL": {
+    "total": 101,
+    "ok": 17,
+    "ok_pct": 16.83
+   },
+   "RO": {
+    "total": 99,
+    "ok": 42,
+    "ok_pct": 42.42
+   },
+   "IR": {
+    "total": 96,
+    "ok": 10,
+    "ok_pct": 10.42
+   },
+   "PE": {
+    "total": 89,
+    "ok": 19,
+    "ok_pct": 21.35
+   },
+   "EC": {
+    "total": 82,
+    "ok": 18,
+    "ok_pct": 21.95
+   },
+   "VE": {
+    "total": 80,
+    "ok": 22,
+    "ok_pct": 27.5
+   },
+   "CL": {
+    "total": 75,
+    "ok": 10,
+    "ok_pct": 13.33
+   },
+   "SY": {
+    "total": 74,
+    "ok": 17,
+    "ok_pct": 22.97
+   },
+   "NP": {
+    "total": 60,
+    "ok": 4,
+    "ok_pct": 6.67
+   },
+   "DO": {
+    "total": 58,
+    "ok": 9,
+    "ok_pct": 15.52
+   },
+   "CZ": {
+    "total": 57,
+    "ok": 3,
+    "ok_pct": 5.26
+   },
+   "ZA": {
+    "total": 53,
+    "ok": 7,
+    "ok_pct": 13.21
+   },
+   "IT": {
+    "total": 52,
+    "ok": 5,
+    "ok_pct": 9.62
+   },
+   "KZ": {
+    "total": 52,
+    "ok": 1,
+    "ok_pct": 1.92
+   },
+   "MG": {
+    "total": 51,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "ES": {
+    "total": 49,
+    "ok": 10,
+    "ok_pct": 20.41
+   },
+   "TW": {
+    "total": 47,
+    "ok": 6,
+    "ok_pct": 12.77
+   },
+   "LV": {
+    "total": 45,
+    "ok": 5,
+    "ok_pct": 11.11
+   },
+   "BG": {
+    "total": 36,
+    "ok": 4,
+    "ok_pct": 11.11
+   },
+   "AU": {
+    "total": 35,
+    "ok": 13,
+    "ok_pct": 37.14
+   },
+   "EG": {
+    "total": 35,
+    "ok": 1,
+    "ok_pct": 2.86
+   },
+   "MY": {
+    "total": 34,
+    "ok": 5,
+    "ok_pct": 14.71
+   },
+   "LT": {
+    "total": 31,
+    "ok": 20,
+    "ok_pct": 64.52
+   },
+   "LY": {
+    "total": 30,
+    "ok": 10,
+    "ok_pct": 33.33
+   },
+   "AE": {
+    "total": 30,
+    "ok": 1,
+    "ok_pct": 3.33
+   },
+   "HU": {
+    "total": 28,
+    "ok": 4,
+    "ok_pct": 14.29
+   },
+   "NE": {
+    "total": 27,
+    "ok": 3,
+    "ok_pct": 11.11
+   },
+   "PY": {
+    "total": 26,
+    "ok": 7,
+    "ok_pct": 26.92
+   },
+   "IQ": {
+    "total": 24,
+    "ok": 3,
+    "ok_pct": 12.5
+   },
+   "AT": {
+    "total": 24,
+    "ok": 1,
+    "ok_pct": 4.17
+   },
+   "BZ": {
+    "total": 24,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "AL": {
+    "total": 23,
+    "ok": 7,
+    "ok_pct": 30.43
+   },
+   "KG": {
+    "total": 23,
+    "ok": 4,
+    "ok_pct": 17.39
+   },
+   "CH": {
+    "total": 21,
+    "ok": 4,
+    "ok_pct": 19.05
+   },
+   "GT": {
+    "total": 20,
+    "ok": 4,
+    "ok_pct": 20.0
+   },
+   "MD": {
+    "total": 18,
+    "ok": 2,
+    "ok_pct": 11.11
+   },
+   "HN": {
+    "total": 16,
+    "ok": 5,
+    "ok_pct": 31.25
+   },
+   "PS": {
+    "total": 16,
+    "ok": 2,
+    "ok_pct": 12.5
+   },
+   "NG": {
+    "total": 15,
+    "ok": 2,
+    "ok_pct": 13.33
+   },
+   "YE": {
+    "total": 14,
+    "ok": 1,
+    "ok_pct": 7.14
+   },
+   "EE": {
+    "total": 14,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "IL": {
+    "total": 13,
+    "ok": 4,
+    "ok_pct": 30.77
+   },
+   "BA": {
+    "total": 12,
+    "ok": 2,
+    "ok_pct": 16.67
+   },
+   "GE": {
+    "total": 11,
+    "ok": 3,
+    "ok_pct": 27.27
+   },
+   "HR": {
+    "total": 11,
+    "ok": 1,
+    "ok_pct": 9.09
+   },
+   "TZ": {
+    "total": 11,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "CY": {
+    "total": 10,
+    "ok": 1,
+    "ok_pct": 10.0
+   },
+   "BW": {
+    "total": 10,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "AM": {
+    "total": 9,
+    "ok": 4,
+    "ok_pct": 44.44
+   },
+   "BO": {
+    "total": 9,
+    "ok": 1,
+    "ok_pct": 11.11
+   },
+   "RS": {
+    "total": 9,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "MK": {
+    "total": 8,
+    "ok": 2,
+    "ok_pct": 25.0
+   },
+   "MN": {
+    "total": 8,
+    "ok": 1,
+    "ok_pct": 12.5
+   },
+   "DK": {
+    "total": 8,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "UZ": {
+    "total": 8,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "MM": {
+    "total": 7,
+    "ok": 2,
+    "ok_pct": 28.57
+   },
+   "PR": {
+    "total": 7,
+    "ok": 2,
+    "ok_pct": 28.57
+   },
+   "ZW": {
+    "total": 7,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "AF": {
+    "total": 7,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "PT": {
+    "total": 7,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "UG": {
+    "total": 6,
+    "ok": 2,
+    "ok_pct": 33.33
+   },
+   "IE": {
+    "total": 6,
+    "ok": 1,
+    "ok_pct": 16.67
+   },
+   "AZ": {
+    "total": 6,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "CM": {
+    "total": 5,
+    "ok": 3,
+    "ok_pct": 60.0
+   },
+   "YT": {
+    "total": 5,
+    "ok": 1,
+    "ok_pct": 20.0
+   },
+   "KM": {
+    "total": 5,
+    "ok": 1,
+    "ok_pct": 20.0
+   },
+   "CR": {
+    "total": 5,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "MW": {
+    "total": 4,
+    "ok": 1,
+    "ok_pct": 25.0
+   },
+   "PA": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "SK": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "UY": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "GH": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "NI": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "LB": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "NZ": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "GR": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "SA": {
+    "total": 4,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "LU": {
+    "total": 3,
+    "ok": 2,
+    "ok_pct": 66.67
+   },
+   "ME": {
+    "total": 3,
+    "ok": 1,
+    "ok_pct": 33.33
+   },
+   "LA": {
+    "total": 3,
+    "ok": 1,
+    "ok_pct": 33.33
+   },
+   "XK": {
+    "total": 3,
+    "ok": 1,
+    "ok_pct": 33.33
+   },
+   "CD": {
+    "total": 3,
+    "ok": 1,
+    "ok_pct": 33.33
+   },
+   "MZ": {
+    "total": 3,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "SB": {
+    "total": 3,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "CW": {
+    "total": 3,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "SN": {
+    "total": 3,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "BY": {
+    "total": 3,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "BF": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "MT": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "GQ": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "LS": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "CG": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "BT": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "BE": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "QA": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "GM": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "NO": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "MA": {
+    "total": 2,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "BJ": {
+    "total": 1,
+    "ok": 1,
+    "ok_pct": 100.0
+   },
+   "SL": {
+    "total": 1,
+    "ok": 1,
+    "ok_pct": 100.0
+   },
+   "GA": {
+    "total": 1,
+    "ok": 1,
+    "ok_pct": 100.0
+   },
+   "BI": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "WS": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "TT": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "ZM": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "CI": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "NC": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "SD": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "SI": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "AO": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "NA": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "SC": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "SV": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "GN": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "ZZ": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "LK": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   },
+   "RW": {
+    "total": 1,
+    "ok": 0,
+    "ok_pct": 0.0
+   }
+  },
+  "exit_country": {
+   "US": 462,
+   "ID": 280,
+   "T1": 105,
+   "PH": 71,
+   "MX": 67,
+   "CO": 62,
+   "DE": 54,
+   "NL": 54,
+   "TR": 53,
+   "IN": 50,
+   "TH": 50,
+   "RU": 44,
+   "RO": 42,
+   "BR": 42,
+   "BD": 39,
+   "CN": 38,
+   "FR": 36,
+   "UA": 30,
+   "PK": 27,
+   "VN": 27,
+   "KE": 25,
+   "VE": 22,
+   "SY": 22,
+   "HK": 22,
+   "LT": 20,
+   "SG": 20,
+   "PE": 19,
+   "JP": 18,
+   "EC": 18,
+   "KH": 16,
+   "GB": 15,
+   "PL": 11,
+   "LY": 10,
+   "CL": 10,
+   "AR": 9,
+   "DO": 9,
+   "IR": 8,
+   "PY": 7,
+   "BG": 6,
+   "ZA": 6,
+   "AL": 6,
+   "KR": 6,
+   "CH": 5,
+   "FI": 5,
+   "LV": 5,
+   "AM": 5,
+   "HN": 5,
+   "IT": 5,
+   "CA": 4,
+   "ES": 4,
+   "KG": 4,
+   "HU": 4,
+   "NP": 4,
+   "GT": 4,
+   "CZ": 3,
+   "CM": 3,
+   "GE": 3,
+   "IQ": 3,
+   "AU": 3,
+   "NE": 3,
+   "MY": 3,
+   "MK": 2,
+   "BA": 2,
+   "IL": 2,
+   "UG": 2,
+   "MM": 2,
+   "PS": 2,
+   "PR": 2,
+   "NG": 2,
+   "SE": 1,
+   "MW": 1,
+   "AT": 1,
+   "HR": 1,
+   "MN": 1,
+   "CY": 1,
+   "EG": 1,
+   "ME": 1,
+   "MD": 1,
+   "BJ": 1,
+   "GF": 1,
+   "TW": 1,
+   "LA": 1,
+   "XK": 1,
+   "SL": 1,
+   "BO": 1,
+   "YE": 1,
+   "GA": 1,
+   "YT": 1,
+   "KZ": 1,
+   "CD": 1,
+   "KM": 1,
+   "AE": 1
+  },
+  "latency_ms": {
+   "min": 74,
+   "p50": 2722,
+   "p90": 8592,
+   "p99": 17002,
+   "max": 29687,
+   "buckets": {
+    "lt_1s": 700,
+    "1s_2s": 200,
+    "2s_5s": 509,
+    "5s_10s": 505,
+    "gte_10s": 138
+   }
+  },
+  "anomalies": {
+   "tor_exit": {
+    "count": 107,
+    "nodes": [
+     {
+      "ip": "54.198.140.56",
+      "port": 34709,
+      "protocol": "https",
+      "exit_ip": "185.220.101.56",
+      "exit_isp": "Network for Tor-Exit traffic."
+     },
+     {
+      "ip": "44.200.234.67",
+      "port": 55821,
+      "protocol": "https",
+      "exit_ip": "192.42.116.55",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "34.229.190.39",
+      "port": 55389,
+      "protocol": "https",
+      "exit_ip": "192.42.116.106",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "54.198.140.56",
+      "port": 28349,
+      "protocol": "https",
+      "exit_ip": "185.220.101.56",
+      "exit_isp": "Network for Tor-Exit traffic."
+     },
+     {
+      "ip": "18.217.248.118",
+      "port": 10090,
+      "protocol": "http",
+      "exit_ip": "192.42.116.57",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "35.183.29.62",
+      "port": 21946,
+      "protocol": "http",
+      "exit_ip": "192.42.116.21",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "34.229.190.39",
+      "port": 8005,
+      "protocol": "https",
+      "exit_ip": "192.42.116.106",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "63.180.203.233",
+      "port": 33254,
+      "protocol": "https",
+      "exit_ip": "185.220.101.19",
+      "exit_isp": "Artikel10 e.V."
+     },
+     {
+      "ip": "18.224.94.46",
+      "port": 41709,
+      "protocol": "https",
+      "exit_ip": "192.42.116.145",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "37.18.73.60",
+      "port": 5566,
+      "protocol": "socks5",
+      "exit_ip": "192.42.116.96",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "35.183.29.62",
+      "port": 59206,
+      "protocol": "https",
+      "exit_ip": "192.42.116.102",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "35.183.78.223",
+      "port": 28281,
+      "protocol": "https",
+      "exit_ip": "192.42.116.53",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "18.224.94.46",
+      "port": 54744,
+      "protocol": "https",
+      "exit_ip": "192.42.116.54",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "78.12.246.254",
+      "port": 5678,
+      "protocol": "http",
+      "exit_ip": "192.42.116.50",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "35.43.246.3",
+      "port": 40983,
+      "protocol": "https",
+      "exit_ip": "192.42.116.117",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "78.12.246.254",
+      "port": 13441,
+      "protocol": "https",
+      "exit_ip": "192.42.116.99",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "18.222.28.236",
+      "port": 18635,
+      "protocol": "https",
+      "exit_ip": "192.42.116.118",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "40.177.104.199",
+      "port": 42195,
+      "protocol": "https",
+      "exit_ip": "192.42.116.47",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "78.12.246.254",
+      "port": 7890,
+      "protocol": "https",
+      "exit_ip": "192.42.116.99",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "35.43.246.3",
+      "port": 14521,
+      "protocol": "https",
+      "exit_ip": "192.42.116.117",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "51.94.221.175",
+      "port": 7487,
+      "protocol": "https",
+      "exit_ip": "192.42.116.111",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "78.12.246.160",
+      "port": 18871,
+      "protocol": "https",
+      "exit_ip": "192.42.116.143",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "18.222.28.236",
+      "port": 354,
+      "protocol": "https",
+      "exit_ip": "192.42.116.118",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "18.144.86.139",
+      "port": 53198,
+      "protocol": "https",
+      "exit_ip": "64.190.76.11",
+      "exit_isp": "Davide Silvetti trading as 'Association Osservatorio Nessuno ODV'"
+     },
+     {
+      "ip": "15.217.214.40",
+      "port": 32637,
+      "protocol": "https",
+      "exit_ip": "192.42.116.104",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "78.12.246.160",
+      "port": 26757,
+      "protocol": "https",
+      "exit_ip": "185.220.100.242",
+      "exit_isp": "Network for Tor-Exit traffic."
+     },
+     {
+      "ip": "13.203.226.116",
+      "port": 32893,
+      "protocol": "http",
+      "exit_ip": "192.42.116.17",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "15.229.149.81",
+      "port": 1080,
+      "protocol": "http",
+      "exit_ip": "192.42.116.96",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "51.16.4.39",
+      "port": 54355,
+      "protocol": "https",
+      "exit_ip": "192.42.116.59",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "16.174.124.173",
+      "port": 19324,
+      "protocol": "https",
+      "exit_ip": "192.42.116.58",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "35.183.78.223",
+      "port": 44927,
+      "protocol": "https",
+      "exit_ip": "147.90.234.214",
+      "exit_isp": "Fourplex Telecom LLC"
+     },
+     {
+      "ip": "35.183.29.62",
+      "port": 39504,
+      "protocol": "https",
+      "exit_ip": "192.42.116.102",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "43.213.58.211",
+      "port": 3128,
+      "protocol": "http",
+      "exit_ip": "192.42.116.115",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "43.212.249.212",
+      "port": 3128,
+      "protocol": "http",
+      "exit_ip": "192.42.116.43",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "18.230.23.72",
+      "port": 58543,
+      "protocol": "https",
+      "exit_ip": "185.129.61.3",
+      "exit_isp": "This network includes a Tor servers and we are sorry for any inconvenience, handled by DOTSRC"
+     },
+     {
+      "ip": "13.203.226.116",
+      "port": 40001,
+      "protocol": "https",
+      "exit_ip": "192.42.116.142",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "35.43.85.195",
+      "port": 40529,
+      "protocol": "https",
+      "exit_ip": "5.255.119.76",
+      "exit_isp": "The Infrastructure Group B.V."
+     },
+     {
+      "ip": "3.106.248.225",
+      "port": 12455,
+      "protocol": "http",
+      "exit_ip": "109.70.100.2",
+      "exit_isp": "Foundation for Applied Privacy"
+     },
+     {
+      "ip": "43.213.72.152",
+      "port": 3128,
+      "protocol": "http",
+      "exit_ip": "198.98.57.151",
+      "exit_isp": "FranTech Solutions"
+     },
+     {
+      "ip": "18.230.23.72",
+      "port": 12794,
+      "protocol": "https",
+      "exit_ip": "5.196.129.56",
+      "exit_isp": "UAB OVH"
+     },
+     {
+      "ip": "13.203.226.116",
+      "port": 41872,
+      "protocol": "https",
+      "exit_ip": "192.42.116.142",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "47.129.105.10",
+      "port": 11238,
+      "protocol": "https",
+      "exit_ip": "192.42.116.114",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "13.215.184.250",
+      "port": 9589,
+      "protocol": "http",
+      "exit_ip": "192.42.116.68",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "16.26.208.68",
+      "port": 17265,
+      "protocol": "http",
+      "exit_ip": "192.42.116.94",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "18.231.126.121",
+      "port": 9888,
+      "protocol": "https",
+      "exit_ip": "192.42.116.113",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "3.26.199.107",
+      "port": 26406,
+      "protocol": "http",
+      "exit_ip": "192.42.116.116",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "15.223.187.219",
+      "port": 21650,
+      "protocol": "https",
+      "exit_ip": "192.42.116.68",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "43.202.114.177",
+      "port": 31754,
+      "protocol": "https",
+      "exit_ip": "192.42.116.66",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "52.195.147.51",
+      "port": 16860,
+      "protocol": "https",
+      "exit_ip": "185.220.101.35",
+      "exit_isp": "Network for Tor-Exit traffic."
+     },
+     {
+      "ip": "52.195.147.51",
+      "port": 17777,
+      "protocol": "https",
+      "exit_ip": "185.220.101.35",
+      "exit_isp": "Network for Tor-Exit traffic."
+     },
+     {
+      "ip": "43.213.79.120",
+      "port": 1080,
+      "protocol": "http",
+      "exit_ip": "178.20.55.182",
+      "exit_isp": "NOS-OIGNONS IPTRANSIT"
+     },
+     {
+      "ip": "3.26.199.107",
+      "port": 55468,
+      "protocol": "https",
+      "exit_ip": "192.42.116.94",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "3.106.248.225",
+      "port": 8086,
+      "protocol": "http",
+      "exit_ip": "192.42.116.16",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "15.223.187.219",
+      "port": 14011,
+      "protocol": "https",
+      "exit_ip": "192.42.116.68",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "43.216.197.62",
+      "port": 23918,
+      "protocol": "https",
+      "exit_ip": "192.42.116.101",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "13.203.208.22",
+      "port": 21999,
+      "protocol": "https",
+      "exit_ip": "185.220.101.63",
+      "exit_isp": "Network for Tor-Exit traffic."
+     },
+     {
+      "ip": "13.203.208.22",
+      "port": 18738,
+      "protocol": "https",
+      "exit_ip": "31.56.4.49",
+      "exit_isp": "idhosting.dk"
+     },
+     {
+      "ip": "43.216.197.62",
+      "port": 50288,
+      "protocol": "https",
+      "exit_ip": "192.42.116.101",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "108.137.124.195",
+      "port": 374,
+      "protocol": "https",
+      "exit_ip": "185.220.101.136",
+      "exit_isp": "CIA TRIAD SECURITY LLC"
+     },
+     {
+      "ip": "16.51.5.77",
+      "port": 13720,
+      "protocol": "https",
+      "exit_ip": "192.42.116.51",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "16.18.22.211",
+      "port": 37,
+      "protocol": "https",
+      "exit_ip": "185.220.101.183",
+      "exit_isp": "CIA TRIAD SECURITY LLC"
+     },
+     {
+      "ip": "18.231.214.206",
+      "port": 59263,
+      "protocol": "https",
+      "exit_ip": "192.42.116.107",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "51.17.99.135",
+      "port": 9002,
+      "protocol": "https",
+      "exit_ip": "192.42.116.61",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "43.207.113.167",
+      "port": 50628,
+      "protocol": "https",
+      "exit_ip": "185.220.101.162",
+      "exit_isp": "CIA TRIAD SECURITY LLC"
+     },
+     {
+      "ip": "13.203.208.22",
+      "port": 44785,
+      "protocol": "http",
+      "exit_ip": "192.42.116.12",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "13.245.183.150",
+      "port": 19945,
+      "protocol": "http",
+      "exit_ip": "192.42.116.12",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "148.224.12.147",
+      "port": 999,
+      "protocol": "http",
+      "exit_ip": "148.224.12.147",
+      "exit_isp": "Jorge Luis Torres Fernandez"
+     },
+     {
+      "ip": "13.209.65.136",
+      "port": 46906,
+      "protocol": "https",
+      "exit_ip": "5.135.253.48",
+      "exit_isp": "UAB OVH"
+     },
+     {
+      "ip": "16.51.53.116",
+      "port": 59185,
+      "protocol": "https",
+      "exit_ip": "45.66.35.36",
+      "exit_isp": "SABOTAGE LLC"
+     },
+     {
+      "ip": "16.51.5.77",
+      "port": 10963,
+      "protocol": "https",
+      "exit_ip": "192.42.116.51",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "15.152.38.117",
+      "port": 37583,
+      "protocol": "https",
+      "exit_ip": "192.42.116.60",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "13.208.246.143",
+      "port": 54528,
+      "protocol": "http",
+      "exit_ip": "192.42.116.17",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "13.209.65.136",
+      "port": 11571,
+      "protocol": "https",
+      "exit_ip": "5.135.253.48",
+      "exit_isp": "UAB OVH"
+     },
+     {
+      "ip": "13.239.253.213",
+      "port": 9374,
+      "protocol": "https",
+      "exit_ip": "192.42.116.117",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "15.152.38.117",
+      "port": 14391,
+      "protocol": "https",
+      "exit_ip": "192.42.116.60",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "15.217.107.97",
+      "port": 46126,
+      "protocol": "http",
+      "exit_ip": "204.8.96.140",
+      "exit_isp": "Quintex Alliance Consulting"
+     },
+     {
+      "ip": "18.231.214.206",
+      "port": 32933,
+      "protocol": "https",
+      "exit_ip": "192.42.116.43",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "3.96.141.200",
+      "port": 5052,
+      "protocol": "https",
+      "exit_ip": "192.42.116.20",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "3.96.141.200",
+      "port": 17827,
+      "protocol": "https",
+      "exit_ip": "192.42.116.118",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "13.239.253.213",
+      "port": 15458,
+      "protocol": "https",
+      "exit_ip": "192.42.116.117",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "109.199.96.116",
+      "port": 9050,
+      "protocol": "socks5",
+      "exit_ip": "109.70.100.8",
+      "exit_isp": "Foundation for Applied Privacy"
+     },
+     {
+      "ip": "148.224.14.194",
+      "port": 999,
+      "protocol": "http",
+      "exit_ip": "148.224.14.194",
+      "exit_isp": "Jorge Luis Torres Fernandez"
+     },
+     {
+      "ip": "5.181.158.54",
+      "port": 1080,
+      "protocol": "socks5",
+      "exit_ip": "203.55.81.2",
+      "exit_isp": "MOJI SAS"
+     },
+     {
+      "ip": "18.175.170.244",
+      "port": 53508,
+      "protocol": "http",
+      "exit_ip": "5.2.69.84",
+      "exit_isp": "The Infrastructure Group B.V."
+     },
+     {
+      "ip": "3.96.141.200",
+      "port": 47634,
+      "protocol": "http",
+      "exit_ip": "23.129.64.142",
+      "exit_isp": "Emerald Onion"
+     },
+     {
+      "ip": "51.85.44.162",
+      "port": 2828,
+      "protocol": "https",
+      "exit_ip": "192.42.116.49",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "34.207.102.197",
+      "port": 26849,
+      "protocol": "https",
+      "exit_ip": "192.42.116.107",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "3.21.247.154",
+      "port": 15201,
+      "protocol": "http",
+      "exit_ip": "192.42.116.61",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "44.251.163.66",
+      "port": 26980,
+      "protocol": "http",
+      "exit_ip": "203.55.81.2",
+      "exit_isp": "MOJI SAS"
+     },
+     {
+      "ip": "13.233.172.115",
+      "port": 18163,
+      "protocol": "http",
+      "exit_ip": "192.42.116.43",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "3.21.247.154",
+      "port": 15386,
+      "protocol": "http",
+      "exit_ip": "192.42.116.51",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "18.175.170.244",
+      "port": 37348,
+      "protocol": "http",
+      "exit_ip": "192.42.116.53",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "158.101.8.92",
+      "port": 1080,
+      "protocol": "socks5",
+      "exit_ip": "192.42.116.59",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "43.242.227.10",
+      "port": 9052,
+      "protocol": "socks4",
+      "exit_ip": "192.42.116.114",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "18.170.45.5",
+      "port": 1652,
+      "protocol": "https",
+      "exit_ip": "192.42.116.52",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "98.81.204.137",
+      "port": 34793,
+      "protocol": "http",
+      "exit_ip": "192.42.116.49",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "52.214.92.206",
+      "port": 21170,
+      "protocol": "https",
+      "exit_ip": "192.42.116.59",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "91.206.92.212",
+      "port": 9050,
+      "protocol": "socks5",
+      "exit_ip": "45.9.168.93",
+      "exit_isp": "MAXKO d.o.o."
+     },
+     {
+      "ip": "3.134.245.77",
+      "port": 43126,
+      "protocol": "https",
+      "exit_ip": "204.8.96.150",
+      "exit_isp": "Quintex Alliance Consulting"
+     },
+     {
+      "ip": "31.56.228.32",
+      "port": 1080,
+      "protocol": "socks5",
+      "exit_ip": "185.220.100.251",
+      "exit_isp": "Network for Tor-Exit traffic."
+     },
+     {
+      "ip": "95.216.117.50",
+      "port": 9050,
+      "protocol": "socks5",
+      "exit_ip": "23.129.64.220",
+      "exit_isp": "Emerald Onion"
+     },
+     {
+      "ip": "34.124.190.108",
+      "port": 8080,
+      "protocol": "socks4",
+      "exit_ip": "23.129.64.211",
+      "exit_isp": "Emerald Onion"
+     },
+     {
+      "ip": "34.124.190.108",
+      "port": 8080,
+      "protocol": "socks5",
+      "exit_ip": "23.129.64.149",
+      "exit_isp": "Emerald Onion"
+     },
+     {
+      "ip": "80.78.25.87",
+      "port": 9050,
+      "protocol": "socks5",
+      "exit_ip": "192.42.116.112",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "160.187.1.225",
+      "port": 9050,
+      "protocol": "socks5",
+      "exit_ip": "185.220.101.165",
+      "exit_isp": "CIA TRIAD SECURITY LLC"
+     },
+     {
+      "ip": "43.242.227.10",
+      "port": 9052,
+      "protocol": "socks5",
+      "exit_ip": "192.42.116.114",
+      "exit_isp": "SURF B.V."
+     },
+     {
+      "ip": "144.91.83.39",
+      "port": 9050,
+      "protocol": "socks5",
+      "exit_ip": "192.42.116.94",
+      "exit_isp": "SURF B.V."
+     }
+    ]
+   },
+   "ipv6_exit": {
+    "count": 51,
+    "nodes": [
+     {
+      "ip": "172.64.68.89",
+      "port": 443,
+      "exit_ip": "2606:4700:3030::",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "172.64.69.89",
+      "port": 443,
+      "exit_ip": "2606:4700:3030::",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "85.192.24.212",
+      "port": 80,
+      "exit_ip": "2a01:e5c0:5c9c::2",
+      "exit_cc": "DE"
+     },
+     {
+      "ip": "38.55.108.7",
+      "port": 8443,
+      "exit_ip": "2602:f656:3::376",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "82.152.132.48",
+      "port": 40000,
+      "exit_ip": "2a09:bac5:512e:1f5::32:fc",
+      "exit_cc": "RO"
+     },
+     {
+      "ip": "45.147.50.64",
+      "port": 1080,
+      "exit_ip": "2a07:d884:100::426",
+      "exit_cc": "DE"
+     },
+     {
+      "ip": "65.109.189.103",
+      "port": 443,
+      "exit_ip": "2a01:4f9:c011:778b::1",
+      "exit_cc": "FI"
+     },
+     {
+      "ip": "82.152.132.170",
+      "port": 40000,
+      "exit_ip": "2a09:bac5:512a:261e::3cc:69",
+      "exit_cc": "RO"
+     },
+     {
+      "ip": "130.17.13.234",
+      "port": 8443,
+      "exit_ip": "2a02:6b40:2000:3416::1",
+      "exit_cc": "DE"
+     },
+     {
+      "ip": "65.109.189.103",
+      "port": 443,
+      "exit_ip": "2a01:4f9:c011:778b::1",
+      "exit_cc": "FI"
+     },
+     {
+      "ip": "159.69.94.125",
+      "port": 443,
+      "exit_ip": "2a01:4f8:1c1a:be82::1",
+      "exit_cc": "DE"
+     },
+     {
+      "ip": "82.66.235.221",
+      "port": 443,
+      "exit_ip": "2a01:e0a:1018:8c90:be24:11ff:fe98:e8b1",
+      "exit_cc": "FR"
+     },
+     {
+      "ip": "204.168.146.56",
+      "port": 443,
+      "exit_ip": "2a01:4f9:c013:ad7a::1",
+      "exit_cc": "FI"
+     },
+     {
+      "ip": "134.65.17.77",
+      "port": 443,
+      "exit_ip": "2603:c025:4002:687e:24ba:c8e5:8981:f119",
+      "exit_cc": "BR"
+     },
+     {
+      "ip": "37.27.36.211",
+      "port": 8443,
+      "exit_ip": "2a01:4f9:c012:27e3::1",
+      "exit_cc": "FI"
+     },
+     {
+      "ip": "77.221.136.60",
+      "port": 8443,
+      "exit_ip": "2a12:5940:4a2d::2",
+      "exit_cc": "GB"
+     },
+     {
+      "ip": "14.137.237.91",
+      "port": 443,
+      "exit_ip": "2602:f864:222:a001:be24:11ff:fe90:c048",
+      "exit_cc": "JP"
+     },
+     {
+      "ip": "111.201.125.211",
+      "port": 8888,
+      "exit_ip": "2408:8207:6081:5350:1db7:551f:5751:2c1e",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "223.72.47.245",
+      "port": 6080,
+      "exit_ip": "2406:ef80:5:4154::10",
+      "exit_cc": "KR"
+     },
+     {
+      "ip": "109.172.80.158",
+      "port": 443,
+      "exit_ip": "2a09:bac5:4e52:270f::3e4:42",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "114.244.211.247",
+      "port": 8888,
+      "exit_ip": "2408:8207:6045:8750:3158:da1b:9574:e373",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.246.192.141",
+      "port": 8888,
+      "exit_ip": "2408:8207:5432:f5d0:201:feff:fe00:126",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.246.194.61",
+      "port": 8888,
+      "exit_ip": "2408:8207:5432:eb80:28e7:b0ad:8e68:487d",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.246.206.34",
+      "port": 8888,
+      "exit_ip": "2408:8207:5436:86a0:484a:dcfc:9d70:705c",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.246.197.148",
+      "port": 8888,
+      "exit_ip": "2408:8207:5432:d320:98b7:9cff:fe0a:9e5f",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.246.194.59",
+      "port": 8888,
+      "exit_ip": "2408:8207:5434:d6a0:9874:ca83:fb34:97e8",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "152.70.237.238",
+      "port": 3128,
+      "exit_ip": "2a09:bac1:3f40::20b:ae",
+      "exit_cc": "KR"
+     },
+     {
+      "ip": "82.163.7.168",
+      "port": 1080,
+      "exit_ip": "2a0e:7d43:0:9d::1",
+      "exit_cc": "CH"
+     },
+     {
+      "ip": "114.249.218.115",
+      "port": 8888,
+      "exit_ip": "2408:8207:1831:3d00:690f:5360:97d1:de08",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "149.248.18.106",
+      "port": 1081,
+      "exit_ip": "2606:9580:103:f::d001",
+      "exit_cc": "CA"
+     },
+     {
+      "ip": "114.246.193.142",
+      "port": 8888,
+      "exit_ip": "2408:8207:5433:8f80:f841:56a8:a8ba:66e9",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.246.197.60",
+      "port": 8888,
+      "exit_ip": "2408:8207:5431:f340:201:feff:fe00:3777",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "43.134.48.140",
+      "port": 443,
+      "exit_ip": "2a09:bac1:6560:8::592:20",
+      "exit_cc": "SG"
+     },
+     {
+      "ip": "114.246.205.194",
+      "port": 8888,
+      "exit_ip": "2408:8207:5433:3780:c14a:1ab1:3576:40ca",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "149.248.18.106",
+      "port": 1080,
+      "exit_ip": "2607:9000:600:33::d001",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "114.249.231.77",
+      "port": 8888,
+      "exit_ip": "2408:8207:1832:1700:f9c9:d3b:dd5b:cfce",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.246.197.167",
+      "port": 8888,
+      "exit_ip": "2408:8207:5436:7820:d4f8:3bba:1490:43af",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "3.112.2.13",
+      "port": 10808,
+      "exit_ip": "2406:da14:df2:ea00:1643:598f:ecf:7616",
+      "exit_cc": "JP"
+     },
+     {
+      "ip": "114.246.196.225",
+      "port": 8888,
+      "exit_ip": "2408:8207:5434:8640:19a7:4e62:183b:5dfe",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "92.205.186.129",
+      "port": 1080,
+      "exit_ip": "2a00:1169:11d:3da0::",
+      "exit_cc": "FR"
+     },
+     {
+      "ip": "172.236.2.41",
+      "port": 3128,
+      "exit_ip": "2600:3c13::2000:f9ff:fe3e:5e48",
+      "exit_cc": "GB"
+     },
+     {
+      "ip": "81.168.119.85",
+      "port": 443,
+      "exit_ip": "2001:1b40:5000:90::5fb0:4d54",
+      "exit_cc": "GB"
+     },
+     {
+      "ip": "141.11.103.66",
+      "port": 1080,
+      "exit_ip": "2a10:4646:121:1:be24:11ff:fe55:cf6a",
+      "exit_cc": "FR"
+     },
+     {
+      "ip": "43.134.48.140",
+      "port": 443,
+      "exit_ip": "2a09:bac1:6500:8::3e6:37",
+      "exit_cc": "SG"
+     },
+     {
+      "ip": "123.121.133.82",
+      "port": 8888,
+      "exit_ip": "2408:8207:6042:3210:4cd0:12e7:5a5e:d0c6",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "104.36.66.80",
+      "port": 40000,
+      "exit_ip": "2a09:bac1:76e0:3d0::57f:b7",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "47.82.73.135",
+      "port": 1011,
+      "exit_ip": "2408:8214:391d:bf90:24b6:f891:70a8:1a",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.245.48.177",
+      "port": 8888,
+      "exit_ip": "2408:8207:3091:300:2cb1:cc78:ea92:6423",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "114.246.203.74",
+      "port": 8888,
+      "exit_ip": "2408:8207:5430:5a20:5576:ad4b:dd58:e40f",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "123.121.123.205",
+      "port": 8888,
+      "exit_ip": "2408:8207:6047:d310:dd61:7055:9862:2963",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "92.205.186.129",
+      "port": 1080,
+      "exit_ip": "2a00:1169:11d:3da0::",
+      "exit_cc": "FR"
+     }
+    ]
+   },
+   "exit_ne_entry": {
+    "count": 639
+   },
+   "exit_country_ne_entry": {
+    "count": 169,
+    "nodes": [
+     {
+      "ip": "192.252.210.233",
+      "port": 4145,
+      "entry_cc": "GB",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "192.252.210.233",
+      "port": 4145,
+      "entry_cc": "GB",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "107.189.11.28",
+      "port": 7443,
+      "entry_cc": "LU",
+      "exit_cc": "CH"
+     },
+     {
+      "ip": "38.55.108.7",
+      "port": 8443,
+      "entry_cc": "HK",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "107.189.11.28",
+      "port": 7443,
+      "entry_cc": "LU",
+      "exit_cc": "CH"
+     },
+     {
+      "ip": "54.198.140.56",
+      "port": 34709,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "203.25.108.72",
+      "port": 443,
+      "entry_cc": "GB",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "44.200.234.67",
+      "port": 55821,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "212.83.147.220",
+      "port": 443,
+      "entry_cc": "FR",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "151.243.153.157",
+      "port": 8118,
+      "entry_cc": "US",
+      "exit_cc": "JP"
+     },
+     {
+      "ip": "34.229.190.39",
+      "port": 55389,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "54.198.140.56",
+      "port": 28349,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "203.25.108.77",
+      "port": 443,
+      "entry_cc": "GB",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "57.128.231.218",
+      "port": 1006,
+      "entry_cc": "PL",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "212.86.118.56",
+      "port": 443,
+      "entry_cc": "PL",
+      "exit_cc": "UA"
+     },
+     {
+      "ip": "18.217.248.118",
+      "port": 10090,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "91.92.250.33",
+      "port": 443,
+      "entry_cc": "AL",
+      "exit_cc": "PL"
+     },
+     {
+      "ip": "35.183.29.62",
+      "port": 21946,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "34.229.190.39",
+      "port": 8005,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "63.180.203.233",
+      "port": 33254,
+      "entry_cc": "DE",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "212.86.118.62",
+      "port": 443,
+      "entry_cc": "PL",
+      "exit_cc": "UA"
+     },
+     {
+      "ip": "18.224.94.46",
+      "port": 41709,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "37.18.73.60",
+      "port": 5566,
+      "entry_cc": "RU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "170.168.15.43",
+      "port": 10808,
+      "entry_cc": "RU",
+      "exit_cc": "BG"
+     },
+     {
+      "ip": "212.86.118.74",
+      "port": 443,
+      "entry_cc": "PL",
+      "exit_cc": "UA"
+     },
+     {
+      "ip": "35.183.29.62",
+      "port": 59206,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "35.183.78.223",
+      "port": 28281,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "18.224.94.46",
+      "port": 54744,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "78.12.246.254",
+      "port": 5678,
+      "entry_cc": "MX",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "35.43.246.3",
+      "port": 40983,
+      "entry_cc": "ES",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "77.221.136.60",
+      "port": 8443,
+      "entry_cc": "SE",
+      "exit_cc": "GB"
+     },
+     {
+      "ip": "78.12.246.254",
+      "port": 13441,
+      "entry_cc": "MX",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "18.222.28.236",
+      "port": 18635,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "40.177.104.199",
+      "port": 42195,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "201.4.69.37",
+      "port": 443,
+      "entry_cc": "TR",
+      "exit_cc": "SY"
+     },
+     {
+      "ip": "114.34.205.21",
+      "port": 1080,
+      "entry_cc": "TW",
+      "exit_cc": "JP"
+     },
+     {
+      "ip": "78.12.246.254",
+      "port": 7890,
+      "entry_cc": "MX",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "35.43.246.3",
+      "port": 14521,
+      "entry_cc": "ES",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "51.94.221.175",
+      "port": 7487,
+      "entry_cc": "ES",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "78.12.246.160",
+      "port": 18871,
+      "entry_cc": "MX",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "111.119.162.248",
+      "port": 10910,
+      "entry_cc": "PK",
+      "exit_cc": "SG"
+     },
+     {
+      "ip": "82.202.156.180",
+      "port": 443,
+      "entry_cc": "RU",
+      "exit_cc": "FI"
+     },
+     {
+      "ip": "18.222.28.236",
+      "port": 354,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "18.144.86.139",
+      "port": 53198,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "15.217.214.40",
+      "port": 32637,
+      "entry_cc": "ES",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "78.12.246.160",
+      "port": 26757,
+      "entry_cc": "MX",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.203.226.116",
+      "port": 32893,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "15.229.149.81",
+      "port": 1080,
+      "entry_cc": "BR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "51.16.4.39",
+      "port": 54355,
+      "entry_cc": "IL",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "16.174.124.173",
+      "port": 19324,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "35.183.78.223",
+      "port": 44927,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "157.90.113.23",
+      "port": 9052,
+      "entry_cc": "DE",
+      "exit_cc": "GB"
+     },
+     {
+      "ip": "57.128.231.218",
+      "port": 1007,
+      "entry_cc": "PL",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "35.183.29.62",
+      "port": 39504,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.213.58.211",
+      "port": 3128,
+      "entry_cc": "TW",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.212.249.212",
+      "port": 3128,
+      "entry_cc": "TW",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "223.72.47.245",
+      "port": 6080,
+      "entry_cc": "CN",
+      "exit_cc": "KR"
+     },
+     {
+      "ip": "18.230.23.72",
+      "port": 58543,
+      "entry_cc": "BR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "94.183.162.84",
+      "port": 443,
+      "entry_cc": "IR",
+      "exit_cc": "DE"
+     },
+     {
+      "ip": "51.79.177.155",
+      "port": 1080,
+      "entry_cc": "SG",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "13.203.226.116",
+      "port": 40001,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "35.43.85.195",
+      "port": 40529,
+      "entry_cc": "ES",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "3.106.248.225",
+      "port": 12455,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.213.72.152",
+      "port": 3128,
+      "entry_cc": "TW",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "18.230.23.72",
+      "port": 12794,
+      "entry_cc": "BR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.203.226.116",
+      "port": 41872,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "47.129.105.10",
+      "port": 11238,
+      "entry_cc": "SG",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.215.184.250",
+      "port": 9589,
+      "entry_cc": "SG",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "16.26.208.68",
+      "port": 17265,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "18.231.126.121",
+      "port": 9888,
+      "entry_cc": "BR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "3.26.199.107",
+      "port": 26406,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "51.79.177.155",
+      "port": 1081,
+      "entry_cc": "SG",
+      "exit_cc": "JP"
+     },
+     {
+      "ip": "15.223.187.219",
+      "port": 21650,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.202.114.177",
+      "port": 31754,
+      "entry_cc": "KR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.132.188.221",
+      "port": 8443,
+      "entry_cc": "HK",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "52.195.147.51",
+      "port": 16860,
+      "entry_cc": "JP",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "52.195.147.51",
+      "port": 17777,
+      "entry_cc": "JP",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.213.79.120",
+      "port": 1080,
+      "entry_cc": "TW",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "3.26.199.107",
+      "port": 55468,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "3.106.248.225",
+      "port": 8086,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "15.223.187.219",
+      "port": 14011,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "85.209.157.181",
+      "port": 8443,
+      "entry_cc": "US",
+      "exit_cc": "IL"
+     },
+     {
+      "ip": "43.216.197.62",
+      "port": 23918,
+      "entry_cc": "MY",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.203.208.22",
+      "port": 21999,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.203.208.22",
+      "port": 18738,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.216.197.62",
+      "port": 50288,
+      "entry_cc": "MY",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "108.137.124.195",
+      "port": 374,
+      "entry_cc": "ID",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "103.162.23.68",
+      "port": 10001,
+      "entry_cc": "VN",
+      "exit_cc": "US"
+     },
+     {
+      "ip": "16.51.5.77",
+      "port": 13720,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "16.18.22.211",
+      "port": 37,
+      "entry_cc": "CH",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "111.119.162.248",
+      "port": 10915,
+      "entry_cc": "PK",
+      "exit_cc": "KR"
+     },
+     {
+      "ip": "18.231.214.206",
+      "port": 59263,
+      "entry_cc": "BR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "51.17.99.135",
+      "port": 9002,
+      "entry_cc": "IL",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.207.113.167",
+      "port": 50628,
+      "entry_cc": "JP",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.203.208.22",
+      "port": 44785,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "170.168.15.43",
+      "port": 10808,
+      "entry_cc": "RU",
+      "exit_cc": "BG"
+     },
+     {
+      "ip": "111.119.162.248",
+      "port": 10900,
+      "entry_cc": "PK",
+      "exit_cc": "GB"
+     },
+     {
+      "ip": "13.245.183.150",
+      "port": 19945,
+      "entry_cc": "ZA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "57.128.231.218",
+      "port": 1005,
+      "entry_cc": "PL",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "191.44.71.249",
+      "port": 8080,
+      "entry_cc": "NL",
+      "exit_cc": "SY"
+     },
+     {
+      "ip": "13.209.65.136",
+      "port": 46906,
+      "entry_cc": "KR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "16.51.53.116",
+      "port": 59185,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "16.51.5.77",
+      "port": 10963,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "195.5.168.195",
+      "port": 8080,
+      "entry_cc": "SY",
+      "exit_cc": "TR"
+     },
+     {
+      "ip": "15.152.38.117",
+      "port": 37583,
+      "entry_cc": "JP",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.208.246.143",
+      "port": 54528,
+      "entry_cc": "JP",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.209.65.136",
+      "port": 11571,
+      "entry_cc": "KR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.239.253.213",
+      "port": 9374,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "195.5.168.131",
+      "port": 8080,
+      "entry_cc": "SY",
+      "exit_cc": "TR"
+     },
+     {
+      "ip": "15.152.38.117",
+      "port": 14391,
+      "entry_cc": "JP",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "31.14.124.45",
+      "port": 8080,
+      "entry_cc": "IR",
+      "exit_cc": "TR"
+     },
+     {
+      "ip": "15.217.107.97",
+      "port": 46126,
+      "entry_cc": "ES",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "70.39.200.115",
+      "port": 1080,
+      "entry_cc": "US",
+      "exit_cc": "HK"
+     },
+     {
+      "ip": "18.231.214.206",
+      "port": 32933,
+      "entry_cc": "BR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "3.96.141.200",
+      "port": 5052,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.136.120.141",
+      "port": 7777,
+      "entry_cc": "CN",
+      "exit_cc": "HK"
+     },
+     {
+      "ip": "3.96.141.200",
+      "port": 17827,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "161.97.78.86",
+      "port": 1080,
+      "entry_cc": "FR",
+      "exit_cc": "TH"
+     },
+     {
+      "ip": "13.239.253.213",
+      "port": 15458,
+      "entry_cc": "AU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "109.199.96.116",
+      "port": 9050,
+      "entry_cc": "FR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "149.248.18.106",
+      "port": 1081,
+      "entry_cc": "US",
+      "exit_cc": "CA"
+     },
+     {
+      "ip": "109.224.242.59",
+      "port": 8080,
+      "entry_cc": "TR",
+      "exit_cc": "SY"
+     },
+     {
+      "ip": "45.133.107.192",
+      "port": 81,
+      "entry_cc": "RU",
+      "exit_cc": "AM"
+     },
+     {
+      "ip": "45.90.13.176",
+      "port": 1080,
+      "entry_cc": "NL",
+      "exit_cc": "DE"
+     },
+     {
+      "ip": "185.222.30.155",
+      "port": 31623,
+      "entry_cc": "IN",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "5.181.158.54",
+      "port": 1080,
+      "entry_cc": "MD",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "18.175.170.244",
+      "port": 53508,
+      "entry_cc": "GB",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "201.4.65.190",
+      "port": 8080,
+      "entry_cc": "TR",
+      "exit_cc": "SY"
+     },
+     {
+      "ip": "201.4.65.79",
+      "port": 46266,
+      "entry_cc": "TR",
+      "exit_cc": "SY"
+     },
+     {
+      "ip": "61.142.113.42",
+      "port": 6666,
+      "entry_cc": "CN",
+      "exit_cc": "HK"
+     },
+     {
+      "ip": "3.96.141.200",
+      "port": 47634,
+      "entry_cc": "CA",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "51.85.44.162",
+      "port": 2828,
+      "entry_cc": "IL",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "45.137.98.74",
+      "port": 1080,
+      "entry_cc": "DE",
+      "exit_cc": "NL"
+     },
+     {
+      "ip": "34.207.102.197",
+      "port": 26849,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "170.233.72.43",
+      "port": 1080,
+      "entry_cc": "FR",
+      "exit_cc": "GF"
+     },
+     {
+      "ip": "45.55.137.21",
+      "port": 1080,
+      "entry_cc": "US",
+      "exit_cc": "BR"
+     },
+     {
+      "ip": "188.191.18.66",
+      "port": 15212,
+      "entry_cc": "RU",
+      "exit_cc": "UA"
+     },
+     {
+      "ip": "109.224.242.98",
+      "port": 8080,
+      "entry_cc": "TR",
+      "exit_cc": "SY"
+     },
+     {
+      "ip": "191.44.71.208",
+      "port": 8080,
+      "entry_cc": "NL",
+      "exit_cc": "SY"
+     },
+     {
+      "ip": "101.42.108.34",
+      "port": 1080,
+      "entry_cc": "CN",
+      "exit_cc": "HK"
+     },
+     {
+      "ip": "191.44.71.163",
+      "port": 8080,
+      "entry_cc": "NL",
+      "exit_cc": "TR"
+     },
+     {
+      "ip": "45.79.227.90",
+      "port": 7000,
+      "entry_cc": "US",
+      "exit_cc": "RU"
+     },
+     {
+      "ip": "3.21.247.154",
+      "port": 15201,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "44.251.163.66",
+      "port": 26980,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "13.233.172.115",
+      "port": 18163,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "3.21.247.154",
+      "port": 15386,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "18.175.170.244",
+      "port": 37348,
+      "entry_cc": "GB",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "158.101.8.92",
+      "port": 1080,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "5.59.205.193",
+      "port": 8080,
+      "entry_cc": "RU",
+      "exit_cc": "DE"
+     },
+     {
+      "ip": "43.242.227.10",
+      "port": 9052,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "201.4.68.80",
+      "port": 8080,
+      "entry_cc": "TR",
+      "exit_cc": "SY"
+     },
+     {
+      "ip": "18.170.45.5",
+      "port": 1652,
+      "entry_cc": "GB",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "193.33.157.18",
+      "port": 8080,
+      "entry_cc": "SY",
+      "exit_cc": "TR"
+     },
+     {
+      "ip": "98.81.204.137",
+      "port": 34793,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "52.214.92.206",
+      "port": 21170,
+      "entry_cc": "IE",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "91.206.92.212",
+      "port": 9050,
+      "entry_cc": "RU",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "47.82.73.135",
+      "port": 1011,
+      "entry_cc": "HK",
+      "exit_cc": "CN"
+     },
+     {
+      "ip": "3.134.245.77",
+      "port": 43126,
+      "entry_cc": "US",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "57.128.249.250",
+      "port": 9052,
+      "entry_cc": "PL",
+      "exit_cc": "DE"
+     },
+     {
+      "ip": "31.56.228.32",
+      "port": 1080,
+      "entry_cc": "FR",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "95.216.117.50",
+      "port": 9050,
+      "entry_cc": "FI",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "149.104.24.86",
+      "port": 40001,
+      "entry_cc": "SG",
+      "exit_cc": "HK"
+     },
+     {
+      "ip": "34.124.190.108",
+      "port": 8080,
+      "entry_cc": "SG",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "34.124.190.108",
+      "port": 8080,
+      "entry_cc": "SG",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "80.78.25.87",
+      "port": 9050,
+      "entry_cc": "SE",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "160.187.1.225",
+      "port": 9050,
+      "entry_cc": "VN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "43.242.227.10",
+      "port": 9052,
+      "entry_cc": "IN",
+      "exit_cc": "T1"
+     },
+     {
+      "ip": "168.110.106.228",
+      "port": 20211,
+      "entry_cc": "KR",
+      "exit_cc": "SG"
+     },
+     {
+      "ip": "144.91.83.39",
+      "port": 9050,
+      "entry_cc": "FR",
+      "exit_cc": "T1"
+     }
+    ]
+   },
+   "exit_ne_declared": {
+    "count": 506
+   },
+   "shared_exits": [
+    {
+     "exit_ip": "198.2.214.3",
+     "entries": 24,
+     "exit_cc": "US",
+     "exit_city": "San Jose",
+     "entry_ips": [
+      "137.175.22.116",
+      "137.175.22.120",
+      "137.175.22.16",
+      "137.175.22.29",
+      "137.175.22.3",
+      "137.175.22.40",
+      "137.175.22.41",
+      "137.175.22.44",
+      "137.175.22.45",
+      "137.175.22.46",
+      "137.175.22.49",
+      "137.175.22.52",
+      "137.175.22.56",
+      "137.175.22.65",
+      "137.175.22.72",
+      "137.175.22.74",
+      "137.175.22.84",
+      "137.175.22.85",
+      "137.175.22.87",
+      "137.175.22.88"
+     ]
+    },
+    {
+     "exit_ip": "38.28.193.1",
+     "entries": 14,
+     "exit_cc": "US",
+     "exit_city": "San Jose",
+     "entry_ips": [
+      "38.28.193.1",
+      "38.28.193.122",
+      "38.28.193.129",
+      "38.28.193.178",
+      "38.28.193.188",
+      "38.28.193.191",
+      "38.28.193.215",
+      "38.28.193.39",
+      "38.28.193.42",
+      "38.28.193.47",
+      "38.28.193.6",
+      "38.28.193.71",
+      "38.28.193.83",
+      "38.28.193.84"
+     ]
+    },
+    {
+     "exit_ip": "142.249.37.30",
+     "entries": 11,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "142.0.133.176",
+      "142.0.133.177",
+      "142.0.133.178",
+      "142.0.139.113",
+      "142.0.139.114",
+      "142.0.139.117",
+      "142.0.139.120",
+      "142.0.139.121",
+      "142.0.139.123",
+      "142.0.139.124",
+      "198.2.219.31"
+     ]
+    },
+    {
+     "exit_ip": "45.11.56.52",
+     "entries": 8,
+     "exit_cc": "NL",
+     "exit_city": "Haarlem",
+     "entry_ips": [
+      "45.11.56.129",
+      "45.11.56.133",
+      "45.11.56.162",
+      "45.11.56.176",
+      "45.11.56.177",
+      "45.11.56.188",
+      "45.11.56.6",
+      "45.11.56.82"
+     ]
+    },
+    {
+     "exit_ip": "64.62.219.198",
+     "entries": 6,
+     "exit_cc": "US",
+     "exit_city": "Houston",
+     "entry_ips": [
+      "65.49.14.178",
+      "72.52.87.198"
+     ]
+    },
+    {
+     "exit_ip": "212.86.126.174",
+     "entries": 5,
+     "exit_cc": "NL",
+     "exit_city": "Haarlem",
+     "entry_ips": [
+      "212.86.126.15",
+      "212.86.126.177",
+      "212.86.126.178",
+      "212.86.126.192",
+      "212.86.127.44"
+     ]
+    },
+    {
+     "exit_ip": "51.15.185.53",
+     "entries": 4,
+     "exit_cc": "FR",
+     "exit_city": "Paris",
+     "entry_ips": [
+      "212.83.152.244",
+      "212.83.153.26",
+      "212.83.183.129",
+      "51.15.185.53"
+     ]
+    },
+    {
+     "exit_ip": "185.254.199.155",
+     "entries": 4,
+     "exit_cc": "NL",
+     "exit_city": "Haarlem",
+     "entry_ips": [
+      "185.254.199.113",
+      "185.254.199.155",
+      "185.254.199.199",
+      "185.254.199.61"
+     ]
+    },
+    {
+     "exit_ip": "192.42.116.117",
+     "entries": 4,
+     "exit_cc": "T1",
+     "exit_city": "Amsterdam",
+     "entry_ips": [
+      "13.239.253.213",
+      "35.43.246.3"
+     ]
+    },
+    {
+     "exit_ip": "206.135.47.106",
+     "entries": 4,
+     "exit_cc": "MX",
+     "exit_city": "León de los Aldama",
+     "entry_ips": [
+      "206.135.47.106",
+      "206.135.47.107",
+      "206.135.47.108",
+      "206.135.47.109"
+     ]
+    },
+    {
+     "exit_ip": "195.154.29.159",
+     "entries": 3,
+     "exit_cc": "FR",
+     "exit_city": "Paris",
+     "entry_ips": [
+      "195.154.29.159",
+      "212.83.154.60",
+      "212.83.180.195"
+     ]
+    },
+    {
+     "exit_ip": "195.154.29.175",
+     "entries": 3,
+     "exit_cc": "FR",
+     "exit_city": "Paris",
+     "entry_ips": [
+      "195.154.29.175",
+      "212.83.155.135",
+      "212.83.177.161"
+     ]
+    },
+    {
+     "exit_ip": "195.154.247.91",
+     "entries": 3,
+     "exit_cc": "FR",
+     "exit_city": "Paris",
+     "entry_ips": [
+      "195.154.247.91",
+      "212.83.145.186",
+      "212.83.167.85"
+     ]
+    },
+    {
+     "exit_ip": "102.244.78.57",
+     "entries": 3,
+     "exit_cc": "CM",
+     "exit_city": "Garoua",
+     "entry_ips": [
+      "102.244.78.61"
+     ]
+    },
+    {
+     "exit_ip": "192.42.116.118",
+     "entries": 3,
+     "exit_cc": "T1",
+     "exit_city": "Amsterdam",
+     "entry_ips": [
+      "18.222.28.236",
+      "3.96.141.200"
+     ]
+    },
+    {
+     "exit_ip": "121.241.64.115",
+     "entries": 3,
+     "exit_cc": "IN",
+     "exit_city": "Delhi",
+     "entry_ips": [
+      "121.241.64.115"
+     ]
+    },
+    {
+     "exit_ip": "192.42.116.59",
+     "entries": 3,
+     "exit_cc": "T1",
+     "exit_city": "Amsterdam",
+     "entry_ips": [
+      "158.101.8.92",
+      "51.16.4.39",
+      "52.214.92.206"
+     ]
+    },
+    {
+     "exit_ip": "192.42.116.43",
+     "entries": 3,
+     "exit_cc": "T1",
+     "exit_city": "Amsterdam",
+     "entry_ips": [
+      "13.233.172.115",
+      "18.231.214.206",
+      "43.212.249.212"
+     ]
+    },
+    {
+     "exit_ip": "192.42.116.114",
+     "entries": 3,
+     "exit_cc": "T1",
+     "exit_city": "Amsterdam",
+     "entry_ips": [
+      "43.242.227.10",
+      "47.129.105.10"
+     ]
+    },
+    {
+     "exit_ip": "192.42.116.68",
+     "entries": 3,
+     "exit_cc": "T1",
+     "exit_city": "Amsterdam",
+     "entry_ips": [
+      "13.215.184.250",
+      "15.223.187.219"
+     ]
+    },
+    {
+     "exit_ip": "192.42.116.94",
+     "entries": 3,
+     "exit_cc": "T1",
+     "exit_city": "Amsterdam",
+     "entry_ips": [
+      "144.91.83.39",
+      "16.26.208.68",
+      "3.26.199.107"
+     ]
+    },
+    {
+     "exit_ip": "192.42.116.51",
+     "entries": 3,
+     "exit_cc": "T1",
+     "exit_city": "Amsterdam",
+     "entry_ips": [
+      "16.51.5.77",
+      "3.21.247.154"
+     ]
+    },
+    {
+     "exit_ip": "2606:4700:3030::",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "San Francisco",
+     "entry_ips": [
+      "172.64.68.89",
+      "172.64.69.89"
+     ]
+    },
+    {
+     "exit_ip": "104.200.152.30",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "104.200.152.30"
+     ]
+    },
+    {
+     "exit_ip": "162.253.68.97",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "162.253.68.97"
+     ]
+    },
+    {
+     "exit_ip": "67.201.59.70",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "67.201.59.70"
+     ]
+    },
+    {
+     "exit_ip": "68.71.247.130",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "68.71.247.130"
+     ]
+    },
+    {
+     "exit_ip": "192.111.137.35",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Atlanta",
+     "entry_ips": [
+      "192.111.137.35"
+     ]
+    },
+    {
+     "exit_ip": "192.252.214.17",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Atlanta",
+     "entry_ips": [
+      "192.252.214.17"
+     ]
+    },
+    {
+     "exit_ip": "142.54.226.214",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "142.54.226.214"
+     ]
+    },
+    {
+     "exit_ip": "199.116.112.6",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Atlanta",
+     "entry_ips": [
+      "199.116.112.6"
+     ]
+    },
+    {
+     "exit_ip": "67.201.33.10",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "67.201.33.10"
+     ]
+    },
+    {
+     "exit_ip": "199.102.106.94",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "199.102.106.94"
+     ]
+    },
+    {
+     "exit_ip": "68.71.242.118",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "68.71.242.118"
+     ]
+    },
+    {
+     "exit_ip": "67.201.39.14",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "67.201.39.14"
+     ]
+    },
+    {
+     "exit_ip": "67.201.35.145",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "67.201.35.145"
+     ]
+    },
+    {
+     "exit_ip": "68.71.245.206",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "68.71.245.206"
+     ]
+    },
+    {
+     "exit_ip": "192.111.134.10",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "192.111.134.10"
+     ]
+    },
+    {
+     "exit_ip": "199.116.114.11",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "199.116.114.11"
+     ]
+    },
+    {
+     "exit_ip": "107.181.168.145",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "107.181.168.145"
+     ]
+    },
+    {
+     "exit_ip": "192.252.220.92",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "192.252.220.92"
+     ]
+    },
+    {
+     "exit_ip": "142.54.232.6",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "142.54.232.6"
+     ]
+    },
+    {
+     "exit_ip": "72.37.217.3",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "72.37.217.3"
+     ]
+    },
+    {
+     "exit_ip": "199.187.210.54",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "199.187.210.54"
+     ]
+    },
+    {
+     "exit_ip": "107.152.98.5",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "107.152.98.5"
+     ]
+    },
+    {
+     "exit_ip": "72.37.216.68",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "72.37.216.68"
+     ]
+    },
+    {
+     "exit_ip": "142.54.228.193",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "142.54.228.193"
+     ]
+    },
+    {
+     "exit_ip": "142.54.236.97",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "142.54.236.97"
+     ]
+    },
+    {
+     "exit_ip": "68.71.240.210",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "68.71.240.210"
+     ]
+    },
+    {
+     "exit_ip": "68.71.241.33",
+     "entries": 2,
+     "exit_cc": "US",
+     "exit_city": "Los Angeles",
+     "entry_ips": [
+      "68.71.241.33"
+     ]
+    }
+   ]
+  },
+  "entry_network": {
+   "hosting_known": 14645,
+   "hosting_ok": 581,
+   "residential_ok": 1471,
+   "hosting_total": 4863
+  },
+  "failures": {
+   "TimeoutError:timed out": 8456,
+   "ConnectionRefusedError:[Errno 111] Connection refused": 2193,
+   "ConnectionResetError:[Errno 104] Connection reset by ": 392,
+   "RuntimeError:handshake-400": 323,
+   "RuntimeError:socks4-rep91": 245,
+   "RuntimeError:handshake-no-status": 218,
+   "RuntimeError:handshake-403": 164,
+   "RuntimeError:echo-not-json": 162,
+   "RuntimeError:socks5-method0xff": 98,
+   "RuntimeError:http-403": 72,
+   "EOFError:closed": 44,
+   "RuntimeError:handshake-307": 26,
+   "RuntimeError:socks5-rep1": 24,
+   "RuntimeError:http-None": 24,
+   "RuntimeError:handshake-500": 23,
+   "RuntimeError:handshake-405": 19,
+   "RuntimeError:handshake-502": 16,
+   "RuntimeError:socks5-rep4": 16,
+   "RuntimeError:socks5-rep5": 12,
+   "RuntimeError:handshake-503": 12,
+   "RuntimeError:socks5-rep2": 11,
+   "RuntimeError:handshake-501": 6,
+   "SSLError:[SSL: SSLV3_ALERT_HANDSHAKE_FAIL": 5,
+   "TimeoutError:_ssl.c:1001: The handshake opera": 5,
+   "RuntimeError:handshake-404": 4,
+   "TimeoutError:The read operation timed out": 4,
+   "RuntimeError:socks5-auth-required": 4,
+   "RuntimeError:handshake-407": 4,
+   "RuntimeError:handshake-308": 3,
+   "RuntimeError:socks5-ver72": 2,
+   "RuntimeError:http-302": 2,
+   "RuntimeError:socks5-rep8": 1,
+   "RuntimeError:handshake-470": 1,
+   "RuntimeError:socks5-rep9": 1,
+   "RuntimeError:socks5-ver60": 1,
+   "RuntimeError:socks5-ver212": 1
+  }
+ },
+ "detail_files": [
+  "history/20261226T020154Z-details-01.json",
+  "history/20261226T020154Z-details-02.json",
+  "history/20261226T020154Z-details-03.json",
+  "history/20261226T020154Z-details-04.json",
+  "history/20261226T020154Z-details-05.json"
+ ]
+}
